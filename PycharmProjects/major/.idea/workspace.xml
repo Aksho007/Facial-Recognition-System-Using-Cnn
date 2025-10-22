@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="78dc740d-2fff-427e-82bb-bf93b65a77c8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Fasterrcnn_vgg16_5678.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/Fasterrcnn_vgg16_5678.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/SSD_major1.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/SSD_major1.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Untitled.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/Untitled.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/comparison.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/comparison.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/fasterrcnn_with_saliency.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/fasterrcnn_with_saliency.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/fasterrcnn_without_saliency.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/fasterrcnn_without_saliency.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/rcnn_major.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/rcnn_major.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/ssd_with_saliencyipynb (1).ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment/Post-final-evaluation/ssd_with_saliencyipynb (1).ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Saliency-based-Guided-Model-for-Object-Detection-in-Camouflage-Environment" />
+  </component>
+  <component name="ProjectId" id="2wvuz9U0is9M5os6qskP2VBdkeR" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "C:/Users/Akshit Sharma"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="78dc740d-2fff-427e-82bb-bf93b65a77c8" name="Changes" comment="" />
+      <created>1746934628036</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1746934628036</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
